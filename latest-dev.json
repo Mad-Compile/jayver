@@ -1,15 +1,15 @@
 {
-  "version": "0.1.679",
+  "version": "0.1.680",
   "notes": "Signed Windows update for Jayver.\n\nIncludes the latest launcher improvements and fixes.",
-  "pub_date": "2026-12-02T12:25:24.059Z",
+  "pub_date": "2026-12-02T19:42:11.166Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWUw5YXJETXBjTGhrSS9EYkFXQUl4aGY0SWROODliUWFyV2w2ZDkvMjJ2OFE4QmxGSkN5TmY4SldmRzNUOGNLc0RlZGRtdmpvd21EbHBBZkgwcEZzY1lHbDQzWktSaGd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjE0MzE4CWZpbGU6SmF5dmVyIExhdW5jaGVyXzAuMS42NzlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS42NzkKcUl5cXJFdGo1emhqUFNtSVlBY21jeEJ3bE5OTitCSXpzeEcrQVZRZjRtSU4valBQOGdVWTV1MVVMU0xPaUVPT2tiMTltUXZCdUNKQXI1c3ZvUmNEQlE9PQo=",
-      "url": "https://api.github.com/repos/Mad-Compile/jayver/releases/assets/822138414"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWUw5YXJETXBjTHJXcXBnSkIzS054V0RZU1NzcDArYjYySXZkcHpCck5mOFY4VCtqK1BGdDJrcHZUQnpvSkRYVnpRYjhHRWxmM1BiMHFaOWp5TTI0Vm9adnlYU1Z5YmdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjQwNTI1CWZpbGU6SmF5dmVyIExhdW5jaGVyXzAuMS42ODBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS42ODAKWXl6ZWhpQS9IdFZQK1FqeS80NkpsYzB2QzhmYmxSbVhpN3Fjc1ZZdmpzcmhCWDdIZUVEQVJiMG03Ym0yalduYTB6L1dyZ0l0bTlBeXlpK1RTdm5VRGc9PQo=",
+      "url": "https://api.github.com/repos/Mad-Compile/jayver/releases/assets/823781116"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWUw5YXJETXBjTGhrSS9EYkFXQUl4aGY0SWROODliUWFyV2w2ZDkvMjJ2OFE4QmxGSkN5TmY4SldmRzNUOGNLc0RlZGRtdmpvd21EbHBBZkgwcEZzY1lHbDQzWktSaGd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjE0MzE4CWZpbGU6SmF5dmVyIExhdW5jaGVyXzAuMS42NzlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS42NzkKcUl5cXJFdGo1emhqUFNtSVlBY21jeEJ3bE5OTitCSXpzeEcrQVZRZjRtSU4valBQOGdVWTV1MVVMU0xPaUVPT2tiMTltUXZCdUNKQXI1c3ZvUmNEQlE9PQo=",
-      "url": "https://api.github.com/repos/Mad-Compile/jayver/releases/assets/822138414"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWUw5YXJETXBjTHJXcXBnSkIzS054V0RZU1NzcDArYjYySXZkcHpCck5mOFY4VCtqK1BGdDJrcHZUQnpvSkRYVnpRYjhHRWxmM1BiMHFaOWp5TTI0Vm9adnlYU1Z5YmdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjQwNTI1CWZpbGU6SmF5dmVyIExhdW5jaGVyXzAuMS42ODBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS42ODAKWXl6ZWhpQS9IdFZQK1FqeS80NkpsYzB2QzhmYmxSbVhpN3Fjc1ZZdmpzcmhCWDdIZUVEQVJiMG03Ym0yalduYTB6L1dyZ0l0bTlBeXlpK1RTdm5VRGc9PQo=",
+      "url": "https://api.github.com/repos/Mad-Compile/jayver/releases/assets/823781116"
     }
   }
 }
