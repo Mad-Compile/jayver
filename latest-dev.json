@@ -1,15 +1,15 @@
 {
-  "version": "0.1.856",
+  "version": "0.1.857",
   "notes": "Signed Windows update for Jayver.\n\nIncludes the latest launcher improvements and fixes.",
-  "pub_date": "2027-01-01T05:43:23.438Z",
+  "pub_date": "2027-01-01T08:08:48.798Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWUw5YXJETXBjTG80UnBKT3dTSG5pczd2cmdMUE5uSGV3M0xjQWF5TVpVbThFaW9jQ1pjempBLyt1RmdRT2g1QmhVSS9RdnAwL0VydjJXbmdWb1FEWVQwVm9OZ3JUQlE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzgyMTk0CWZpbGU6SmF5dmVyIExhdW5jaGVyXzAuMS44NTZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS44NTYKWEhhS3ZIR3JhL1UycjRzRXlYc1FmNVNDRE9hVU9KR3p4Z0hkc2o1NHIrVWtmQU1vdU1IcGRxM3I3Zks0NyszcDJobU9MbVNlbllJaVZPUDRzYVJMQlE9PQo=",
-      "url": "https://github.com/Mad-Compile/jayver/releases/download/jayver-dev-856/Jayver.Launcher_0.1.856_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWUw5YXJETXBjTHJhSjkwMEdWTCttWmpxZ2ZWRHFoS2ZZcmtEU0RCakhNei9Jbnh0aDB6aVBUUzJBWng4cDVqcTYzRkJHdThkcHNCeDRqcE5KYVlSd3Uwa0hKS05KUWdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzkwOTIzCWZpbGU6SmF5dmVyIExhdW5jaGVyXzAuMS44NTdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS44NTcKUUxDdjVLZ3RFTXNSbGRLOUJiSkljWmYyUE5VQkN1WmFEanF0Ym9VNFNWQjdJbTVTdDUvWmNvSUlnbFJ0ZDQwZ0FqOVUzbVBnK0wzRkg1Mkg5Sk9LREE9PQo=",
+      "url": "https://github.com/Mad-Compile/jayver/releases/download/jayver-dev-857/Jayver.Launcher_0.1.857_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWUw5YXJETXBjTG80UnBKT3dTSG5pczd2cmdMUE5uSGV3M0xjQWF5TVpVbThFaW9jQ1pjempBLyt1RmdRT2g1QmhVSS9RdnAwL0VydjJXbmdWb1FEWVQwVm9OZ3JUQlE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzgyMTk0CWZpbGU6SmF5dmVyIExhdW5jaGVyXzAuMS44NTZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS44NTYKWEhhS3ZIR3JhL1UycjRzRXlYc1FmNVNDRE9hVU9KR3p4Z0hkc2o1NHIrVWtmQU1vdU1IcGRxM3I3Zks0NyszcDJobU9MbVNlbllJaVZPUDRzYVJMQlE9PQo=",
-      "url": "https://github.com/Mad-Compile/jayver/releases/download/jayver-dev-856/Jayver.Launcher_0.1.856_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWUw5YXJETXBjTHJhSjkwMEdWTCttWmpxZ2ZWRHFoS2ZZcmtEU0RCakhNei9Jbnh0aDB6aVBUUzJBWng4cDVqcTYzRkJHdThkcHNCeDRqcE5KYVlSd3Uwa0hKS05KUWdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzkwOTIzCWZpbGU6SmF5dmVyIExhdW5jaGVyXzAuMS44NTdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS44NTcKUUxDdjVLZ3RFTXNSbGRLOUJiSkljWmYyUE5VQkN1WmFEanF0Ym9VNFNWQjdJbTVTdDUvWmNvSUlnbFJ0ZDQwZ0FqOVUzbVBnK0wzRkg1Mkg5Sk9LREE9PQo=",
+      "url": "https://github.com/Mad-Compile/jayver/releases/download/jayver-dev-857/Jayver.Launcher_0.1.857_x64-setup.exe"
     }
   }
 }
